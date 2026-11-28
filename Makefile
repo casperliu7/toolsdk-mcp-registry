@@ -1,4 +1,5 @@
 build:
+	false
 	bun scripts/cat-dirs.ts
   # Install the dependencies needed to run `indexing-lists.ts`
 	pnpm install --no-frozen-lockfile
